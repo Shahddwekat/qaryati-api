@@ -14,7 +14,7 @@ See the [architecture overview](docs/architecture/overview.md).
 ## Team
 | Name | GitHub | Main modules |
 |------|--------|--------------|
-| Shahd | [@Shahddwekat](https://github.com/Shahddwekat) | villages, geography, shared infrastructure (database, CI, errors, Swagger, Docker, k6) |
+| Shahd | [@Shahddwekat](https://github.com/Shahddwekat) | villages, geography, shared infrastructure  |
 | Batool | [@BatoolMasri](https://github.com/BatoolMasri) | auth, users, audit |
 | Dana | [@danasamaro](https://github.com/danasamaro) | sources, verification, population |
 | Jana | [@janasalahat](https://github.com/janasalahat) | heritage, geocoding |
